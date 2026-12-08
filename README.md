@@ -32,7 +32,14 @@ Perfil "mão na massa", com foco em <b>automação, infraestrutura como código 
 
 ###
 
-<h2 align="left">📌 Projetos em Destaque</h2>
+<h2 align="left">📌 Projetos em Destaque - Java </h2>
+
+###
+
+* **[Todo](https://github.com/DiegoMeloDevOps/terraform-learning):** Um Projeto de criação de uma API de lista de tarefas utilizando Spring boot Web , JPA, Hibernate, Postgres, Maven e Lombok
+
+###
+<h2 align="left">📌 Projetos em Destaque - DevOps & Cloud Computing</h2>
 
 ###
 
