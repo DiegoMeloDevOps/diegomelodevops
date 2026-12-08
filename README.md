@@ -28,6 +28,7 @@ Perfil "mão na massa", com foco em <b>automação, infraestrutura como código 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="40" alt="GitHub Actions logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="Bash logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/java-original.svg" height="40" alt="Java logo" />
 </div>
 
 ###
